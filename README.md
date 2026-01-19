@@ -1,8 +1,3 @@
-Voici **la même contenu**, **la même langue (anglais)**, **le même contexte**, mais **mieux structuré et plus design** en **Markdown** ✨
-(Idéal pour GitHub, README.md ou rapport)
-
----
-
 # 🌸 Iris Flower Classification Using Machine Learning
 
 ---
